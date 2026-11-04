@@ -2,3 +2,12 @@ node_modules
 .env
 .DS_Store
 *.log
+
+# Environment variables & secrets (added by GitHub Guardian)
+.env.*
+*.env
+!.env.example
+!.env.sample
+.envrc
+.venv/
+venv/
